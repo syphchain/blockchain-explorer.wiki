@@ -1,4 +1,0 @@
-
---
-
-syphchain team
